@@ -32,7 +32,7 @@ export async function GET(request, { params }) {
     // Add the URL to the blog post
     const blogWithUrl = {
       ...blog,
-      url: `/website/${practiceId}/blog/${blog.id}`
+      url: `/${practiceId}/blog/${blog.id}`
     };
 
     return NextResponse.json(blogWithUrl);

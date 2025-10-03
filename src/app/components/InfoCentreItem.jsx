@@ -7,7 +7,7 @@ const InfoCentreItem = ({ sectionItemId, subCategories }) => {
 
   const handleSubCategoryClick = (subCategory) => {
     setSelectedSubCategory(subCategory);
-    router.push(`/website/67/info_centre/${sectionItemId}`);
+    router.push(`/67/info_centre/${sectionItemId}`);
   };
 
   return (

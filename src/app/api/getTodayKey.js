@@ -2,7 +2,7 @@ import md5 from 'md5';
 
 const getTodayKey = () => {
   const today = new Date();
-  const formattedDate = today.toISOString().split('T')[0]; // YYYY-MM-DD format
+  const formattedDate = today.toISOString().split('T')[0];
   return md5(formattedDate);
 };
 
